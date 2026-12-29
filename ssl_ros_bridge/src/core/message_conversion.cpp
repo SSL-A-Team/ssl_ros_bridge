@@ -697,6 +697,8 @@ ssl_league_msgs::msg::VisionGeometryCameraCalibration fromProto(
   ros_msg.derived_camera_world_t.x = proto_msg.derived_camera_world_tx() * mmTom;
   ros_msg.derived_camera_world_t.y = proto_msg.derived_camera_world_ty() * mmTom;
   ros_msg.derived_camera_world_t.z = proto_msg.derived_camera_world_tz() * mmTom;
+  ros_msg.image_width = proto_msg.pixel_image_width();
+  ros_msg.image_height = proto_msg.pixel_image_height();
 
   return ros_msg;
 }

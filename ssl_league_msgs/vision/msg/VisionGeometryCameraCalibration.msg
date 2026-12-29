@@ -4,3 +4,5 @@ geometry_msgs/Point32 principal_point
 float32 distortion
 geometry_msgs/Pose pose
 geometry_msgs/Point32 derived_camera_world_t
+uint32 image_width
+uint32 image_height
